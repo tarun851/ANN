@@ -2,3 +2,5 @@ streamlit
 numpy<2
 matplotlib
 scikit-learn
+tensorflow
+pandas
